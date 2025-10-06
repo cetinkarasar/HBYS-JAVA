@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="controller.ReceteYazController"
+      spacing="10" alignment="CENTER" prefWidth="400" prefHeight="400">
+
+    <Label text="E-Reçete Yazma" style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+
+    <!-- Hasta Seçimi -->
+    <HBox spacing="10">
+        <Label text="Hasta:"/>
+        <ComboBox fx:id="cmbHasta" prefWidth="200"/>
+    </HBox>
+
+    <!-- Doktor Seçimi -->
+    <HBox spacing="10">
+        <Label text="Doktor:"/>
+        <ComboBox fx:id="cmbDoktor" prefWidth="200"/>
+    </HBox>
+
+    <!-- İlaç Seçimi -->
+    <HBox spacing="10">
+        <Label text="İlaçlar:"/>
+        <ListView fx:id="lstIlaclar" prefHeight="150" prefWidth="250"/>
+    </HBox>
+
+    <!-- Buton -->
+    <Button text="Reçete Yazdır" onAction="#handleReceteYaz"/>
+    <Button text="Ana Menüye Dön" onAction="#goAnaMenu"/>
+
+</VBox>

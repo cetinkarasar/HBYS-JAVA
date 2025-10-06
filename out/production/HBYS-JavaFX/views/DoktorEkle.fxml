@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.*?>
+
+<VBox spacing="10" alignment="CENTER" xmlns:fx="http://javafx.com/fxml" fx:controller="controller.DoktorEkleController">
+    <Label text="Doktor Ekleme Formu" style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+
+    <TextField fx:id="txtAd" promptText="Ad"/>
+    <TextField fx:id="txtSoyad" promptText="Soyad"/>
+    <TextField fx:id="txtBrans" promptText="Branş"/>
+
+    <Button text="Kaydet" onAction="#handleKaydet"/>
+    <Button text="Ana Menüye Dön" onAction="#goAnaMenu"/>
+</VBox>

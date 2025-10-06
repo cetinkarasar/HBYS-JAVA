@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="controller.AnaMenuController"
+      spacing="15" alignment="CENTER">
+
+    <padding>
+        <Insets top="30" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <Label text="HBYS - Ana Menü" style="-fx-font-size: 20px; -fx-font-weight: bold;"/>
+    <Button text="Doktor İstatistikleri" onAction="#goDoktorIstatistik"/>
+
+    <Button text="Hasta Yönetimi" onAction="#goHasta"/>
+    <Button text="Doktor Yönetimi" onAction="#goDoktor"/>
+    <Button text="Randevu Yönetimi" onAction="#goRandevu"/>
+    <Button text="Randevu Al" onAction="#goRandevuA"/>
+    <Button text="Doktor Programı" onAction="#goDoktorProgram" prefWidth="200"/>
+    <Button text="Reçete Yaz" onAction="#goReceteYaz" prefWidth="200"/>
+    <Button text="Reçete Görüntüle" onAction="#goReceteGoster"/>
+    <Button text="Reçete Sil" onAction="#goReceteSil"/>
+
+</VBox>

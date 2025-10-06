@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="controller.RandevuController"
+      spacing="10" alignment="CENTER">
+
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <Label text="Randevu Listesi" style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+    <Button text="Ana Menüye Dön" onAction="#goAnaMenu"/>
+
+    <TableView fx:id="randevuTable" prefHeight="300">
+        <columns>
+            <TableColumn text="ID" fx:id="idCol"/>
+            <TableColumn text="Hasta" fx:id="hastaCol"/>
+            <TableColumn text="Doktor" fx:id="doktorCol"/>
+            <TableColumn text="Tarih" fx:id="tarihCol"/>
+            <TableColumn text="Saat" fx:id="saatCol"/>
+        </columns>
+    </TableView>
+    <Button text="Randevu İptal Et" onAction="#handleDelete"/>
+
+</VBox>

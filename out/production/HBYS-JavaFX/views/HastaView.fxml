@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="controller.HastaController"
+      spacing="10" alignment="CENTER">
+
+    <!-- Kenar boşlukları -->
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <!-- Başlık -->
+    <Label text="Hasta Kayıt Ekranı" style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+
+    <!-- Hasta formu -->
+    <TextField fx:id="adField" promptText="Ad"/>
+    <TextField fx:id="soyadField" promptText="Soyad"/>
+    <TextField fx:id="tcField" promptText="TC No"/>
+    <TextField fx:id="dogumField" promptText="Doğum Tarihi (YYYY-AA-GG)"/>
+    <ComboBox fx:id="cmbCinsiyet" prefWidth="150.0" promptText="Cinsiyet"/>
+
+    <!-- Buton -->
+    <Button text="Hasta Ekle" onAction="#ekleHasta"/>
+    <Button text="Ana Menüye Dön" onAction="#goAnaMenu"/>
+
+
+    <!-- Listeleme tablosu -->
+    <TableView fx:id="hastaTable" prefHeight="200">
+        <columns>
+            <TableColumn text="ID" fx:id="idCol"/>
+            <TableColumn text="Ad" fx:id="adCol"/>
+            <TableColumn text="Soyad" fx:id="soyadCol"/>
+            <TableColumn text="TC" fx:id="tcCol"/>
+            <TableColumn text="Doğum" fx:id="dogumCol"/>
+            <TableColumn text="Cinsiyet" fx:id="cinsiyetCol"/>
+        </columns>
+    </TableView>
+
+
+
+</VBox>
